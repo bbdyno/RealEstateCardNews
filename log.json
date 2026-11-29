@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-10",
-  "series": "budget",
-  "title": "서울 16억대 30평형",
-  "id": "18343711975286082",
-  "link": "https://www.instagram.com/p/DeTFq7kEe2Y/",
-  "at": "2026-10-10T12:12"
- },
- {
-  "date": "2026-10-10",
   "series": "dong2",
   "title": "영등포구 동별 대표 아파트 20평형",
   "id": "17905640241577644",
@@ -2398,5 +2390,13 @@
   "id": "18105203198554231",
   "link": "https://www.instagram.com/p/DgSEnUyGxgc/",
   "at": "2026-11-28T19:46"
+ },
+ {
+  "date": "2026-11-29",
+  "series": "dong",
+  "title": "동대문구 동별 대표 아파트 30평형",
+  "id": "18134054245873336",
+  "link": "https://www.instagram.com/p/DgToMO5AOgk/",
+  "at": "2026-11-29T10:16"
  }
 ]
