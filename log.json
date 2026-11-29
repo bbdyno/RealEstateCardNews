@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-10",
-  "series": "rank2",
-  "title": "인천 거래량 순위",
-  "id": "18115676093029488",
-  "link": "https://www.instagram.com/p/DeTdtpymwOI/",
-  "at": "2026-10-10T15:42"
- },
- {
-  "date": "2026-10-10",
   "series": "reelday",
   "title": "성북구 동별 대표 아파트 릴스",
   "id": "17990445638861279",
@@ -2398,5 +2390,13 @@
   "id": "17917563417604226",
   "link": "https://www.instagram.com/p/DgUHIRAkb1e/",
   "at": "2026-11-29T14:46"
+ },
+ {
+  "date": "2026-11-29",
+  "series": "rank2",
+  "title": "서울 거래량 순위",
+  "id": "18120325163025016",
+  "link": "https://www.instagram.com/p/DgUNeebDkO2/",
+  "at": "2026-11-29T15:42"
  }
 ]
