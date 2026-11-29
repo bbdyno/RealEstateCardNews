@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-10",
-  "series": "cash",
-  "title": "현금 5억 갈아타기 가족 · 서울",
-  "id": "18113702513593543",
-  "link": "https://www.instagram.com/p/DeT5K-KFb9k/",
-  "at": "2026-10-10T19:42"
- },
- {
-  "date": "2026-10-10",
   "series": "budget2",
   "title": "서울 16억대 20평형",
   "id": "18165254305491643",
@@ -2398,5 +2390,13 @@
   "id": "18668364088057934",
   "link": "https://www.instagram.com/p/DgUpA7JIBmF/",
   "at": "2026-11-29T19:42"
+ },
+ {
+  "date": "2026-11-30",
+  "series": "rank",
+  "title": "대전 신고가 순위",
+  "id": "18431382757156706",
+  "link": "https://www.instagram.com/p/DgV-7N8EbY_/",
+  "at": "2026-11-30T08:13"
  }
 ]
