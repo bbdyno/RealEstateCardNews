@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-11",
-  "series": "dong",
-  "title": "종로구 동별 대표 아파트 30평형",
-  "id": "18118240691023050",
-  "link": "https://www.instagram.com/p/DeVcsNvGpns/",
-  "at": "2026-10-11T10:11"
- },
- {
-  "date": "2026-10-11",
   "series": "budget",
   "title": "서울 18억대 30평형",
   "id": "17983023618095665",
@@ -2398,5 +2390,13 @@
   "id": "18110331568976062",
   "link": "https://www.instagram.com/p/DgWybAuERLA/",
   "at": "2026-11-30T15:43"
+ },
+ {
+  "date": "2026-11-30",
+  "series": "cash",
+  "title": "현금 3억 맞벌이 부부 · 서울",
+  "id": "18113006750263897",
+  "link": "https://www.instagram.com/p/DgXOEQEG0_7/",
+  "at": "2026-11-30T19:44"
  }
 ]
