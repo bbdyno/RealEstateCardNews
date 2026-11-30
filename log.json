@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-11",
-  "series": "budget",
-  "title": "서울 18억대 30평형",
-  "id": "17983023618095665",
-  "link": "https://www.instagram.com/p/DeVqdtzDokQ/",
-  "at": "2026-10-11T12:12"
- },
- {
-  "date": "2026-10-11",
   "series": "dong2",
   "title": "종로구 동별 대표 아파트 20평형",
   "id": "18151007758551867",
@@ -2398,5 +2390,13 @@
   "id": "18113006750263897",
   "link": "https://www.instagram.com/p/DgXOEQEG0_7/",
   "at": "2026-11-30T19:44"
+ },
+ {
+  "date": "2026-12-01",
+  "series": "rank2",
+  "title": "인천 시·구 집값 순위",
+  "id": "18119340617042759",
+  "link": "https://www.instagram.com/p/DgYL1iwCSCb/",
+  "at": "2026-12-01T04:44"
  }
 ]
