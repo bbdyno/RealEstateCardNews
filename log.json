@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-11",
-  "series": "rank",
-  "title": "경기 하락 순위",
-  "id": "18063077501546777",
-  "link": "https://www.instagram.com/p/DeVPEYcj4kc/",
-  "at": "2026-10-11T08:12"
- },
- {
-  "date": "2026-10-11",
   "series": "dong",
   "title": "종로구 동별 대표 아파트 30평형",
   "id": "18118240691023050",
@@ -2398,5 +2390,13 @@
   "id": "18137757364759221",
   "link": "https://www.instagram.com/p/DgWrhXokRLC/",
   "at": "2026-11-30T14:43"
+ },
+ {
+  "date": "2026-11-30",
+  "series": "rank2",
+  "title": "전남광주 하락 순위",
+  "id": "18110331568976062",
+  "link": "https://www.instagram.com/p/DgWybAuERLA/",
+  "at": "2026-11-30T15:43"
  }
 ]
