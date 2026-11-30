@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-10-10",
-  "series": "budget2",
-  "title": "서울 16억대 20평형",
-  "id": "18165254305491643",
-  "link": "https://www.instagram.com/p/DeUG5pRke0f/",
-  "at": "2026-10-10T21:42"
- },
- {
   "date": "2026-10-11",
   "series": "rank",
   "title": "경기 하락 순위",
@@ -2398,5 +2390,13 @@
   "id": "18431382757156706",
   "link": "https://www.instagram.com/p/DgV-7N8EbY_/",
   "at": "2026-11-30T08:13"
+ },
+ {
+  "date": "2026-11-30",
+  "series": "dong2",
+  "title": "중구 동별 대표 아파트 20평형",
+  "id": "18137757364759221",
+  "link": "https://www.instagram.com/p/DgWrhXokRLC/",
+  "at": "2026-11-30T14:43"
  }
 ]
