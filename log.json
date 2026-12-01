@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-10-11",
-  "series": "budget2",
-  "title": "서울 18억대 20평형",
-  "id": "18070546403497045",
-  "link": "https://www.instagram.com/p/DeWrt0Lm8vJ/",
-  "at": "2026-10-11T21:42"
- },
- {
   "date": "2026-10-12",
   "series": "rank",
   "title": "서울 신고가 순위",
@@ -2398,5 +2390,13 @@
   "id": "17967947367211661",
   "link": "https://www.instagram.com/p/DgZQh-SFuNl/",
   "at": "2026-12-01T14:44"
+ },
+ {
+  "date": "2026-12-02",
+  "series": "dong",
+  "title": "구로구 동별 대표 아파트 30평형",
+  "id": "18659103295011142",
+  "link": "https://www.instagram.com/p/DgagCXUiYs8/",
+  "at": "2026-12-02T02:19"
  }
 ]
