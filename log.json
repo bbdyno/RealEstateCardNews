@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-11",
-  "series": "cash",
-  "title": "현금 2억 신혼부부 · 경기",
-  "id": "18090146837671224",
-  "link": "https://www.instagram.com/p/DeWeAlam5xf/",
-  "at": "2026-10-11T19:42"
- },
- {
-  "date": "2026-10-11",
   "series": "budget2",
   "title": "서울 18억대 20평형",
   "id": "18070546403497045",
@@ -2398,5 +2390,13 @@
   "id": "18085030055372139",
   "link": "https://www.instagram.com/p/DgYxtYqmjOe/",
   "at": "2026-12-01T10:15"
+ },
+ {
+  "date": "2026-12-01",
+  "series": "dong2",
+  "title": "서대문구 동별 대표 아파트 20평형",
+  "id": "17967947367211661",
+  "link": "https://www.instagram.com/p/DgZQh-SFuNl/",
+  "at": "2026-12-01T14:44"
  }
 ]
