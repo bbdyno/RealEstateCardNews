@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-12",
-  "series": "rank2",
-  "title": "경기 시·구 집값 순위",
-  "id": "18077755532426225",
-  "link": "https://www.instagram.com/p/DeYnUlTldYm/",
-  "at": "2026-10-12T15:42"
- },
- {
-  "date": "2026-10-12",
   "series": "cash",
   "title": "현금 5억 갈아타기 가족 · 인천",
   "id": "17946024624312954",
@@ -2398,5 +2390,13 @@
   "id": "18160935214523609",
   "link": "https://www.instagram.com/p/Dgbmbb4DryU/",
   "at": "2026-12-02T12:34"
+ },
+ {
+  "date": "2026-12-02",
+  "series": "cash",
+  "title": "현금 3억 맞벌이 부부 · 인천",
+  "id": "18145810192613332",
+  "link": "https://www.instagram.com/p/DgcGhrvnA2P/",
+  "at": "2026-12-02T17:15"
  }
 ]
