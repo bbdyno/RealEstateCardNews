@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-13",
-  "series": "rank",
-  "title": "전남광주 하락 순위",
-  "id": "18121329923060981",
-  "link": "https://www.instagram.com/p/DeaYmdJEWnb/",
-  "at": "2026-10-13T08:12"
- },
- {
-  "date": "2026-10-13",
   "series": "dong",
   "title": "강서구 동별 대표 아파트 30평형",
   "id": "18117409352051358",
@@ -2398,5 +2390,13 @@
   "id": "18116066423176751",
   "link": "https://www.instagram.com/p/DgdK6kMGSRS/",
   "at": "2026-12-03T03:12"
+ },
+ {
+  "date": "2026-12-03",
+  "series": "dong",
+  "title": "송파구 동별 대표 아파트 30평형",
+  "id": "18106308326400250",
+  "link": "https://www.instagram.com/p/DgdpnveISn1/",
+  "at": "2026-12-03T07:41"
  }
 ]
