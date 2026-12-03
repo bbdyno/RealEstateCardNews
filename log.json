@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-13",
-  "series": "rank2",
-  "title": "서울 해제된 신고가",
-  "id": "18242877952314275",
-  "link": "https://www.instagram.com/p/DebMIv1G_h_/",
-  "at": "2026-10-13T15:42"
- },
- {
-  "date": "2026-10-13",
   "series": "reelday",
   "title": "성동구 동별 대표 아파트 릴스",
   "id": "18149891521517397",
@@ -2398,5 +2390,13 @@
   "id": "18364911652217190",
   "link": "https://www.instagram.com/p/Dge8YgnHLHh/",
   "at": "2026-12-03T19:44"
+ },
+ {
+  "date": "2026-12-04",
+  "series": "rank",
+  "title": "전남광주 시·구 집값 순위",
+  "id": "18339383185274716",
+  "link": "https://www.instagram.com/p/DggKfzYiSsL/",
+  "at": "2026-12-04T07:06"
  }
 ]
