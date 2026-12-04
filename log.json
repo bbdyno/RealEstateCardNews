@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-13",
-  "series": "cash",
-  "title": "현금 3억 맞벌이 부부 · 서울",
-  "id": "18133830709660920",
-  "link": "https://www.instagram.com/p/DebnmteG1Vg/",
-  "at": "2026-10-13T19:42"
- },
- {
-  "date": "2026-10-13",
   "series": "budget2",
   "title": "경기 5억대 20평형",
   "id": "18131579155748373",
@@ -2398,5 +2390,13 @@
   "id": "18175620250462903",
   "link": "https://www.instagram.com/p/DggiR7WjMMb/",
   "at": "2026-12-04T10:34"
+ },
+ {
+  "date": "2026-12-04",
+  "series": "dong2",
+  "title": "강남구 동별 대표 아파트 20평형",
+  "id": "17968934823211541",
+  "link": "https://www.instagram.com/p/Dgg-6ZqEZe1/",
+  "at": "2026-12-04T14:44"
  }
 ]
