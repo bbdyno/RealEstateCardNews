@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-16",
-  "series": "dong",
-  "title": "은평구 동별 대표 아파트 30평형",
-  "id": "18233795800324594",
-  "link": "https://www.instagram.com/p/DeiUsH0GMJD/",
-  "at": "2026-10-16T10:11"
- },
- {
-  "date": "2026-10-16",
   "series": "budget",
   "title": "서울 11억대 30평형",
   "id": "18126957760914333",
@@ -2398,5 +2390,13 @@
   "id": "18106069109057068",
   "link": "https://www.instagram.com/p/DgkFxqQoMV6/",
   "at": "2026-12-05T19:42"
+ },
+ {
+  "date": "2026-12-06",
+  "series": "rank",
+  "title": "울산 하락 순위",
+  "id": "17941701075125529",
+  "link": "https://www.instagram.com/p/DglbqPUIwAL/",
+  "at": "2026-12-06T08:13"
  }
 ]
