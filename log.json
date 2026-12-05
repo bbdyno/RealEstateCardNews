@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-14",
-  "series": "cash",
-  "title": "현금 1억 사회초년생 · 경기",
-  "id": "18103749608209206",
-  "link": "https://www.instagram.com/p/DeeMdJNnHEB/",
-  "at": "2026-10-14T19:42"
- },
- {
-  "date": "2026-10-14",
   "series": "budget2",
   "title": "인천 4억대 20평형",
   "id": "18179373286431118",
@@ -2398,5 +2390,13 @@
   "id": "18442674796194585",
   "link": "https://www.instagram.com/p/DgjjUXnFnTO/",
   "at": "2026-12-05T14:41"
+ },
+ {
+  "date": "2026-12-05",
+  "series": "rank2",
+  "title": "대구 하락 순위",
+  "id": "18190571023424741",
+  "link": "https://www.instagram.com/p/DgjqQqxkXMA/",
+  "at": "2026-12-05T15:42"
  }
 ]
