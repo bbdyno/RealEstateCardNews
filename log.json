@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-17",
-  "series": "dong",
-  "title": "영등포구 동별 대표 아파트 30평형",
-  "id": "17889986697684905",
-  "link": "https://www.instagram.com/p/Dek5cvPjbVV/",
-  "at": "2026-10-17T10:11"
- },
- {
-  "date": "2026-10-17",
   "series": "budget",
   "title": "서울 6억대 30평형",
   "id": "18072491774753745",
@@ -2398,5 +2390,13 @@
   "id": "18648624211013094",
   "link": "https://www.instagram.com/p/DgpPvZ-EfDs/",
   "at": "2026-12-07T19:45"
+ },
+ {
+  "date": "2026-12-08",
+  "series": "rank",
+  "title": "세종 하락 순위",
+  "id": "18141841303769703",
+  "link": "https://www.instagram.com/p/DgqlpGJlhRY/",
+  "at": "2026-12-08T08:16"
  }
 ]
