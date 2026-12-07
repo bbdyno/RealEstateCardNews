@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-10-16",
-  "series": "budget2",
-  "title": "서울 11억대 20평형",
-  "id": "18134196040743258",
-  "link": "https://www.instagram.com/p/DejjvRZILJq/",
-  "at": "2026-10-16T21:42"
- },
- {
   "date": "2026-10-17",
   "series": "rank",
   "title": "세종 신고가 순위",
@@ -2398,5 +2390,13 @@
   "id": "18134882600510841",
   "link": "https://www.instagram.com/p/DgoOcAuFZT2/",
   "at": "2026-12-07T10:15"
+ },
+ {
+  "date": "2026-12-07",
+  "series": "dong2",
+  "title": "성북구 동별 대표 아파트 20평형",
+  "id": "18382717513242843",
+  "link": "https://www.instagram.com/p/DgotSKLINs9/",
+  "at": "2026-12-07T14:44"
  }
 ]
