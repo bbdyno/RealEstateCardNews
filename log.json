@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-18",
-  "series": "dong",
-  "title": "강동구 동별 대표 아파트 30평형",
-  "id": "17919903768452852",
-  "link": "https://www.instagram.com/p/DenePaLlYxy/",
-  "at": "2026-10-18T10:11"
- },
- {
-  "date": "2026-10-18",
   "series": "budget",
   "title": "경기 4억대 30평형",
   "id": "18113248667038854",
@@ -2398,5 +2390,13 @@
   "id": "18652086016015351",
   "link": "https://www.instagram.com/p/DgstogNGApi/",
   "at": "2026-12-09T04:04"
+ },
+ {
+  "date": "2026-12-09",
+  "series": "rank",
+  "title": "대구 거래량 순위",
+  "id": "18095994602210594",
+  "link": "https://www.instagram.com/p/DgtKGJhFd_C/",
+  "at": "2026-12-09T08:13"
  }
 ]
