@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-17",
-  "series": "budget",
-  "title": "서울 6억대 30평형",
-  "id": "18072491774753745",
-  "link": "https://www.instagram.com/p/DelHPKclb3A/",
-  "at": "2026-10-17T12:12"
- },
- {
-  "date": "2026-10-17",
   "series": "dong2",
   "title": "영등포구 동별 대표 아파트 20평형",
   "id": "18125454940927711",
@@ -2398,5 +2390,13 @@
   "id": "18141841303769703",
   "link": "https://www.instagram.com/p/DgqlpGJlhRY/",
   "at": "2026-12-08T08:16"
+ },
+ {
+  "date": "2026-12-08",
+  "series": "cash",
+  "title": "현금 1억 사회초년생 · 인천",
+  "id": "18127336991049721",
+  "link": "https://www.instagram.com/p/Dgqq7nzCXwj/",
+  "at": "2026-12-08T09:02"
  }
 ]
