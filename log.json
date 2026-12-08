@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-18",
-  "series": "rank",
-  "title": "대전 하락 순위",
-  "id": "18573504775076796",
-  "link": "https://www.instagram.com/p/DenQmPOj30A/",
-  "at": "2026-10-18T08:12"
- },
- {
-  "date": "2026-10-18",
   "series": "dong",
   "title": "강동구 동별 대표 아파트 30평형",
   "id": "17919903768452852",
@@ -2398,5 +2390,13 @@
   "id": "18199901665402057",
   "link": "https://www.instagram.com/p/DgrRwm6HM2A/",
   "at": "2026-12-08T14:42"
+ },
+ {
+  "date": "2026-12-09",
+  "series": "rank2",
+  "title": "대전 하락 순위",
+  "id": "18652086016015351",
+  "link": "https://www.instagram.com/p/DgstogNGApi/",
+  "at": "2026-12-09T04:04"
  }
 ]
