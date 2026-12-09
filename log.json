@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-19",
-  "series": "dong",
-  "title": "중랑구 동별 대표 아파트 30평형",
-  "id": "18141072223622776",
-  "link": "https://www.instagram.com/p/DeqDDeMAANw/",
-  "at": "2026-10-19T10:11"
- },
- {
-  "date": "2026-10-19",
   "series": "budget",
   "title": "서울 8억대 30평형",
   "id": "18103520381572223",
@@ -2398,5 +2390,13 @@
   "id": "18095503496228495",
   "link": "https://www.instagram.com/p/DgvkolZD9D7/",
   "at": "2026-12-10T06:43"
+ },
+ {
+  "date": "2026-12-10",
+  "series": "rank",
+  "title": "서울 해제된 신고가",
+  "id": "18135746162478958",
+  "link": "https://www.instagram.com/p/DgvvGifH16I/",
+  "at": "2026-12-10T08:15"
  }
 ]
