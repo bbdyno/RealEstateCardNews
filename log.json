@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-19",
-  "series": "rank",
-  "title": "서울 신고가 순위",
-  "id": "17908425510591770",
-  "link": "https://www.instagram.com/p/Dep1V1HFqHH/",
-  "at": "2026-10-19T08:11"
- },
- {
-  "date": "2026-10-19",
   "series": "dong",
   "title": "중랑구 동별 대표 아파트 30평형",
   "id": "18141072223622776",
@@ -2398,5 +2390,13 @@
   "id": "18117848666176997",
   "link": "https://www.instagram.com/p/DgvUaOLiWtB/",
   "at": "2026-12-10T04:22"
+ },
+ {
+  "date": "2026-12-10",
+  "series": "rank2",
+  "title": "부산 하락 순위",
+  "id": "18095503496228495",
+  "link": "https://www.instagram.com/p/DgvkolZD9D7/",
+  "at": "2026-12-10T06:43"
  }
 ]
