@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-18",
-  "series": "budget",
-  "title": "경기 4억대 30평형",
-  "id": "18113248667038854",
-  "link": "https://www.instagram.com/p/DensEvZF7lo/",
-  "at": "2026-10-18T12:12"
- },
- {
-  "date": "2026-10-18",
   "series": "dong2",
   "title": "강동구 동별 대표 아파트 20평형",
   "id": "18628361347042606",
@@ -2398,5 +2390,13 @@
   "id": "18095994602210594",
   "link": "https://www.instagram.com/p/DgtKGJhFd_C/",
   "at": "2026-12-09T08:13"
+ },
+ {
+  "date": "2026-12-09",
+  "series": "dong",
+  "title": "은평구 동별 대표 아파트 30평형",
+  "id": "17925530484461477",
+  "link": "https://www.instagram.com/p/DgtX5balTBH/",
+  "at": "2026-12-09T10:14"
  }
 ]
