@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-18",
-  "series": "rank2",
-  "title": "경기 해제된 신고가",
-  "id": "18146079109598626",
-  "link": "https://www.instagram.com/p/DeoEIhTkfKt/",
-  "at": "2026-10-18T15:42"
- },
- {
-  "date": "2026-10-18",
   "series": "cash",
   "title": "현금 2억 신혼부부 · 인천",
   "id": "18002159025002153",
@@ -2398,5 +2390,13 @@
   "id": "17917729092288818",
   "link": "https://www.instagram.com/p/Dgt2yvqm7c5/",
   "at": "2026-12-09T14:44"
+ },
+ {
+  "date": "2026-12-09",
+  "series": "rank2",
+  "title": "경기 하락 순위",
+  "id": "17993297994082226",
+  "link": "https://www.instagram.com/p/Dgt9qJrEQxt/",
+  "at": "2026-12-09T15:44"
  }
 ]
