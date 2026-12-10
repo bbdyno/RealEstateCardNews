@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-19",
-  "series": "dong2",
-  "title": "중랑구 동별 대표 아파트 20평형",
-  "id": "18073599422767222",
-  "link": "https://www.instagram.com/p/Deqh8x_FsPC/",
-  "at": "2026-10-19T14:41"
- },
- {
-  "date": "2026-10-19",
   "series": "rank2",
   "title": "부산 거래량 순위",
   "id": "18123918514914608",
@@ -2398,5 +2390,13 @@
   "id": "18424144048082633",
   "link": "https://www.instagram.com/p/Dgv73qKlQhD/",
   "at": "2026-12-10T10:06"
+ },
+ {
+  "date": "2026-12-10",
+  "series": "dong",
+  "title": "강동구 동별 대표 아파트 30평형",
+  "id": "17960514612272090",
+  "link": "https://www.instagram.com/p/Dgv8xuOGyAo/",
+  "at": "2026-12-10T10:14"
  }
 ]
