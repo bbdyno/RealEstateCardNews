@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-10-19",
-  "series": "budget2",
-  "title": "서울 8억대 20평형",
-  "id": "18373187605245189",
-  "link": "https://www.instagram.com/p/DerSEbeG32O/",
-  "at": "2026-10-19T21:42"
- },
- {
   "date": "2026-10-20",
   "series": "dong",
   "title": "마포구 동별 대표 아파트 30평형",
@@ -2398,5 +2390,13 @@
   "id": "17951808669368983",
   "link": "https://www.instagram.com/p/Dgxdc-pkf5u/",
   "at": "2026-12-11T00:19"
+ },
+ {
+  "date": "2026-12-11",
+  "series": "dong2",
+  "title": "중랑구 동별 대표 아파트 20평형",
+  "id": "18141955891631614",
+  "link": "https://www.instagram.com/p/DgyGYijGX2Z/",
+  "at": "2026-12-11T06:17"
  }
 ]
