@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-20",
-  "series": "rank2",
-  "title": "경기 거래량 순위",
-  "id": "17873628720602260",
-  "link": "https://www.instagram.com/p/DetNusFnM9I/",
-  "at": "2026-10-20T15:42"
- },
- {
-  "date": "2026-10-20",
   "series": "reelday",
   "title": "용산구 동별 대표 아파트 릴스",
   "id": "18115573139020461",
@@ -2398,5 +2390,13 @@
   "id": "17921640768536889",
   "link": "https://www.instagram.com/p/DgyzY0KEdMk/",
   "at": "2026-12-11T12:50"
+ },
+ {
+  "date": "2026-12-11",
+  "series": "dong2",
+  "title": "마포구 동별 대표 아파트 20평형",
+  "id": "18119461217590176",
+  "link": "https://www.instagram.com/p/DgzAJqHEcAN/",
+  "at": "2026-12-11T14:42"
  }
 ]
