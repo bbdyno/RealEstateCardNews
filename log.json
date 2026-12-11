@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-10-20",
-  "series": "budget2",
-  "title": "경기 8억대 20평형",
-  "id": "18091820261223489",
-  "link": "https://www.instagram.com/p/Det2-_Lm3aM/",
-  "at": "2026-10-20T21:43"
- },
- {
   "date": "2026-10-21",
   "series": "rank",
   "title": "인천 거래량 순위",
@@ -2398,5 +2390,13 @@
   "id": "17922163593498811",
   "link": "https://www.instagram.com/p/Dg0JJcNmx0W/",
   "at": "2026-12-12T01:19"
+ },
+ {
+  "date": "2026-12-12",
+  "series": "dong2",
+  "title": "용산구 동별 대표 아파트 20평형",
+  "id": "18125642299983440",
+  "link": "https://www.instagram.com/p/Dg0yafwFIXM/",
+  "at": "2026-12-12T07:20"
  }
 ]
