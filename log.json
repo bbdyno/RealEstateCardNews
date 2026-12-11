@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-20",
-  "series": "budget",
-  "title": "경기 8억대 30평형",
-  "id": "18105006560356084",
-  "link": "https://www.instagram.com/p/Des1u0BILPb/",
-  "at": "2026-10-20T12:13"
- },
- {
-  "date": "2026-10-20",
   "series": "dong2",
   "title": "마포구 동별 대표 아파트 20평형",
   "id": "18018881330949007",
@@ -2398,5 +2390,13 @@
   "id": "18043388063650585",
   "link": "https://www.instagram.com/p/DgyV2ibmJAo/",
   "at": "2026-12-11T08:32"
+ },
+ {
+  "date": "2026-12-11",
+  "series": "dong",
+  "title": "마포구 동별 대표 아파트 30평형",
+  "id": "18121455382816905",
+  "link": "https://www.instagram.com/p/DgyhRNUG9Hs/",
+  "at": "2026-12-11T10:12"
  }
 ]
