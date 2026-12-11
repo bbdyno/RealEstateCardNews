@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-21",
-  "series": "rank",
-  "title": "인천 거래량 순위",
-  "id": "17950200873341781",
-  "link": "https://www.instagram.com/p/Deu--eMDsl9/",
-  "at": "2026-10-21T08:12"
- },
- {
-  "date": "2026-10-21",
   "series": "dong",
   "title": "서초구 동별 대표 아파트 30평형",
   "id": "17973136245173196",
@@ -2398,5 +2390,13 @@
   "id": "18125642299983440",
   "link": "https://www.instagram.com/p/Dg0yafwFIXM/",
   "at": "2026-12-12T07:20"
+ },
+ {
+  "date": "2026-12-12",
+  "series": "rank",
+  "title": "경기 신고가 순위",
+  "id": "18135674035790493",
+  "link": "https://www.instagram.com/p/Dg04dhCCZ6n/",
+  "at": "2026-12-12T08:13"
  }
 ]
