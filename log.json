@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-20",
-  "series": "cash",
-  "title": "현금 3억 맞벌이 부부 · 경기",
-  "id": "18110144357524265",
-  "link": "https://www.instagram.com/p/DetpLi5Fi30/",
-  "at": "2026-10-20T19:42"
- },
- {
-  "date": "2026-10-20",
   "series": "budget2",
   "title": "경기 8억대 20평형",
   "id": "18091820261223489",
@@ -2398,5 +2390,13 @@
   "id": "18038522108884756",
   "link": "https://www.instagram.com/p/DgzHDy2ESLn/",
   "at": "2026-12-11T15:42"
+ },
+ {
+  "date": "2026-12-12",
+  "series": "dong",
+  "title": "용산구 동별 대표 아파트 30평형",
+  "id": "17922163593498811",
+  "link": "https://www.instagram.com/p/Dg0JJcNmx0W/",
+  "at": "2026-12-12T01:19"
  }
 ]
