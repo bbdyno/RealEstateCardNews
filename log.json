@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-21",
-  "series": "dong",
-  "title": "서초구 동별 대표 아파트 30평형",
-  "id": "17973136245173196",
-  "link": "https://www.instagram.com/p/DevMqR1Dlxw/",
-  "at": "2026-10-21T10:11"
- },
- {
-  "date": "2026-10-21",
   "series": "budget",
   "title": "서울 13억대 30평형",
   "id": "17975566650152439",
@@ -2398,5 +2390,13 @@
   "id": "18135674035790493",
   "link": "https://www.instagram.com/p/Dg04dhCCZ6n/",
   "at": "2026-12-12T08:13"
+ },
+ {
+  "date": "2026-12-12",
+  "series": "dong",
+  "title": "서초구 동별 대표 아파트 30평형",
+  "id": "18101332052403343",
+  "link": "https://www.instagram.com/p/Dg1GNsZEUhI/",
+  "at": "2026-12-12T10:13"
  }
 ]
