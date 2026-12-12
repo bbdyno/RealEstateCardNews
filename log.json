@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-10-21",
-  "series": "budget2",
-  "title": "서울 13억대 20평형",
-  "id": "18111094619210830",
-  "link": "https://www.instagram.com/p/DewbotjFkuP/",
-  "at": "2026-10-21T21:41"
- },
- {
   "date": "2026-10-22",
   "series": "dong",
   "title": "성동구 동별 대표 아파트 30평형",
@@ -2398,5 +2390,13 @@
   "id": "18117383525137553",
   "link": "https://www.instagram.com/p/Dg2ovDqG3Af/",
   "at": "2026-12-13T00:34"
+ },
+ {
+  "date": "2026-12-13",
+  "series": "dong2",
+  "title": "성동구 동별 대표 아파트 20평형",
+  "id": "18051575933831761",
+  "link": "https://www.instagram.com/p/Dg3OHQxn-QI/",
+  "at": "2026-12-13T06:01"
  }
 ]
