@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-10-22",
-  "series": "budget2",
-  "title": "서울 15억대 20평형",
-  "id": "17968145304077904",
-  "link": "https://www.instagram.com/p/DezAhackfb7/",
-  "at": "2026-10-22T21:42"
- },
- {
   "date": "2026-10-23",
   "series": "dong",
   "title": "중구 동별 대표 아파트 30평형",
@@ -2398,5 +2390,13 @@
   "id": "18168975439541721",
   "link": "https://www.instagram.com/p/Dg5t8yRmY57/",
   "at": "2026-12-14T05:17"
+ },
+ {
+  "date": "2026-12-14",
+  "series": "rank2",
+  "title": "인천 거래량 순위",
+  "id": "17975506232960687",
+  "link": "https://www.instagram.com/p/Dg57idckeda/",
+  "at": "2026-12-14T07:16"
  }
 ]
