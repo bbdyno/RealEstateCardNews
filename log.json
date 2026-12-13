@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-22",
-  "series": "motion",
-  "title": "경기 하락 순위 TOP 5 영상",
-  "id": "18105286742371019",
-  "link": "https://www.instagram.com/reel/DeyeK0EIHqe/",
-  "at": "2026-10-22T16:42"
- },
- {
-  "date": "2026-10-22",
   "series": "reelday",
   "title": "경기 신고가 순위 TOP 5 영상",
   "id": "18360192709218715",
@@ -2398,5 +2390,13 @@
   "id": "18092137583705356",
   "link": "https://www.instagram.com/p/Dg4KE88DhsI/",
   "at": "2026-12-13T14:45"
+ },
+ {
+  "date": "2026-12-13",
+  "series": "rank2",
+  "title": "울산 신고가 순위",
+  "id": "18234172927327128",
+  "link": "https://www.instagram.com/p/Dg4RFP1mwKu/",
+  "at": "2026-12-13T15:46"
  }
 ]
