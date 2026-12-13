@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-22",
-  "series": "reelday",
-  "title": "경기 신고가 순위 TOP 5 영상",
-  "id": "18360192709218715",
-  "link": "https://www.instagram.com/reel/Deyowj3FHpG/",
-  "at": "2026-10-22T18:15"
- },
- {
-  "date": "2026-10-22",
   "series": "cash",
   "title": "현금 5억 갈아타기 가족 · 서울",
   "id": "17919731676456243",
@@ -2398,5 +2390,13 @@
   "id": "18234172927327128",
   "link": "https://www.instagram.com/p/Dg4RFP1mwKu/",
   "at": "2026-12-13T15:46"
+ },
+ {
+  "date": "2026-12-13",
+  "series": "cash",
+  "title": "현금 1억 사회초년생 · 인천",
+  "id": "17996153403105247",
+  "link": "https://www.instagram.com/p/Dg4shzAG4Ht/",
+  "at": "2026-12-13T19:46"
  }
 ]
