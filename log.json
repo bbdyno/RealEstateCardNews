@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-22",
-  "series": "cash",
-  "title": "현금 5억 갈아타기 가족 · 서울",
-  "id": "17919731676456243",
-  "link": "https://www.instagram.com/p/DeyywHNoBVI/",
-  "at": "2026-10-22T19:42"
- },
- {
-  "date": "2026-10-22",
   "series": "budget2",
   "title": "서울 15억대 20평형",
   "id": "17968145304077904",
@@ -2398,5 +2390,13 @@
   "id": "17996153403105247",
   "link": "https://www.instagram.com/p/Dg4shzAG4Ht/",
   "at": "2026-12-13T19:46"
+ },
+ {
+  "date": "2026-12-14",
+  "series": "dong2",
+  "title": "중구 동별 대표 아파트 20평형",
+  "id": "18168975439541721",
+  "link": "https://www.instagram.com/p/Dg5t8yRmY57/",
+  "at": "2026-12-14T05:17"
  }
 ]
