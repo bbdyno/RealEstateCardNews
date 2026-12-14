@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-23",
-  "series": "cash",
-  "title": "현금 2억 신혼부부 · 경기",
-  "id": "17900569662603354",
-  "link": "https://www.instagram.com/p/De1YCNnm9s1/",
-  "at": "2026-10-23T19:46"
- },
- {
-  "date": "2026-10-23",
   "series": "budget2",
   "title": "서울 18억대 20평형",
   "id": "18641246662007648",
@@ -2398,5 +2390,13 @@
   "id": "18140149930669663",
   "link": "https://www.instagram.com/p/Dg7yJY7lDET/",
   "at": "2026-12-15T00:32"
+ },
+ {
+  "date": "2026-12-15",
+  "series": "rank",
+  "title": "경기 하락 순위",
+  "id": "18385173310214996",
+  "link": "https://www.instagram.com/p/Dg8oCksFIyl/",
+  "at": "2026-12-15T08:23"
  }
 ]
