@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-23",
-  "series": "budget",
-  "title": "서울 18억대 30평형",
-  "id": "18081570263376214",
-  "link": "https://www.instagram.com/p/De0kVtiFgoN/",
-  "at": "2026-10-23T12:15"
- },
- {
-  "date": "2026-10-23",
   "series": "motion",
   "title": "서울 신고가 순위 TOP 5 영상",
   "id": "17992272309071367",
@@ -2398,5 +2390,13 @@
   "id": "17932460805433239",
   "link": "https://www.instagram.com/p/Dg6PlUqCaDw/",
   "at": "2026-12-14T10:11"
+ },
+ {
+  "date": "2026-12-14",
+  "series": "cash",
+  "title": "현금 3억 맞벌이 부부 · 인천",
+  "id": "18110306654572457",
+  "link": "https://www.instagram.com/p/Dg6WfrMlOML/",
+  "at": "2026-12-14T11:12"
  }
 ]
