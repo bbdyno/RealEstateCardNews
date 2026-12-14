@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-23",
-  "series": "motion",
-  "title": "서울 신고가 순위 TOP 5 영상",
-  "id": "17992272309071367",
-  "link": "https://www.instagram.com/reel/De0oCe6kk6V/",
-  "at": "2026-10-23T12:47"
- },
- {
-  "date": "2026-10-23",
   "series": "dong2",
   "title": "중구 동별 대표 아파트 20평형",
   "id": "18117968653951278",
@@ -2398,5 +2390,13 @@
   "id": "18110306654572457",
   "link": "https://www.instagram.com/p/Dg6WfrMlOML/",
   "at": "2026-12-14T11:12"
+ },
+ {
+  "date": "2026-12-14",
+  "series": "rank2",
+  "title": "경기 거래량 순위",
+  "id": "17938804113146837",
+  "link": "https://www.instagram.com/p/Dg61f0jm7qQ/",
+  "at": "2026-12-14T15:43"
  }
 ]
