@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-23",
-  "series": "rank",
-  "title": "부산 시·구 집값 순위",
-  "id": "18118854326277371",
-  "link": "https://www.instagram.com/p/De0g7_LAE7e/",
-  "at": "2026-10-23T11:45"
- },
- {
-  "date": "2026-10-23",
   "series": "budget",
   "title": "서울 18억대 30평형",
   "id": "18081570263376214",
@@ -2398,5 +2390,13 @@
   "id": "18031196762867981",
   "link": "https://www.instagram.com/p/Dg6Cb_4o1ZO/",
   "at": "2026-12-14T08:16"
+ },
+ {
+  "date": "2026-12-14",
+  "series": "dong",
+  "title": "서대문구 동별 대표 아파트 30평형",
+  "id": "17932460805433239",
+  "link": "https://www.instagram.com/p/Dg6PlUqCaDw/",
+  "at": "2026-12-14T10:11"
  }
 ]
