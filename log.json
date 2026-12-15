@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-24",
-  "series": "dong",
-  "title": "동대문구 동별 대표 아파트 30평형",
-  "id": "18149016223559962",
-  "link": "https://www.instagram.com/p/De27jQCjR8T/",
-  "at": "2026-10-24T10:16"
- },
- {
-  "date": "2026-10-24",
   "series": "budget",
   "title": "서울 7억대 30평형",
   "id": "17894533758437356",
@@ -2398,5 +2390,13 @@
   "id": "18038267369913305",
   "link": "https://www.instagram.com/p/Dg80lgMDvPJ/",
   "at": "2026-12-15T10:13"
+ },
+ {
+  "date": "2026-12-15",
+  "series": "rank2",
+  "title": "서울 시·구 집값 순위",
+  "id": "18402836347164464",
+  "link": "https://www.instagram.com/p/Dg8-32miUDA/",
+  "at": "2026-12-15T11:43"
  }
 ]
