@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-24",
-  "series": "rank2",
-  "title": "울산 거래량 순위",
-  "id": "17911620375483278",
-  "link": "https://www.instagram.com/p/De3g5qRmy2q/",
-  "at": "2026-10-24T15:42"
- },
- {
-  "date": "2026-10-24",
   "series": "reelday",
   "title": "서대문구 동별 대표 아파트 릴스",
   "id": "18110140403121272",
@@ -2398,5 +2390,13 @@
   "id": "18658096924014865",
   "link": "https://www.instagram.com/p/Dg-fPndoOQO/",
   "at": "2026-12-16T01:45"
+ },
+ {
+  "date": "2026-12-16",
+  "series": "dong",
+  "title": "송파구 동별 대표 아파트 30평형",
+  "id": "17960551350315581",
+  "link": "https://www.instagram.com/p/Dg-3ZMAFNqV/",
+  "at": "2026-12-16T05:16"
  }
 ]
