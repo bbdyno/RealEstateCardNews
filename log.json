@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-24",
-  "series": "rank",
-  "title": "전남광주 신고가 순위",
-  "id": "17911246956483372",
-  "link": "https://www.instagram.com/p/De2t2ehGsAZ/",
-  "at": "2026-10-24T08:16"
- },
- {
-  "date": "2026-10-24",
   "series": "dong",
   "title": "동대문구 동별 대표 아파트 30평형",
   "id": "18149016223559962",
@@ -2398,5 +2390,13 @@
   "id": "18654553411043144",
   "link": "https://www.instagram.com/p/Dg8oNsUIAJk/",
   "at": "2026-12-15T08:25"
+ },
+ {
+  "date": "2026-12-15",
+  "series": "dong",
+  "title": "동작구 동별 대표 아파트 30평형",
+  "id": "18038267369913305",
+  "link": "https://www.instagram.com/p/Dg80lgMDvPJ/",
+  "at": "2026-12-15T10:13"
  }
 ]
