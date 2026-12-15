@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-24",
-  "series": "dong2",
-  "title": "동대문구 동별 대표 아파트 20평형",
-  "id": "17884242555522655",
-  "link": "https://www.instagram.com/p/De3Z7aIFXtw/",
-  "at": "2026-10-24T14:41"
- },
- {
-  "date": "2026-10-24",
   "series": "rank2",
   "title": "울산 거래량 순위",
   "id": "17911620375483278",
@@ -2398,5 +2390,13 @@
   "id": "17997496212025912",
   "link": "https://www.instagram.com/p/Dg9iyhbFafy/",
   "at": "2026-12-15T16:57"
+ },
+ {
+  "date": "2026-12-16",
+  "series": "rank",
+  "title": "서울 거래량 순위",
+  "id": "18658096924014865",
+  "link": "https://www.instagram.com/p/Dg-fPndoOQO/",
+  "at": "2026-12-16T01:45"
  }
 ]
