@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-24",
-  "series": "cash",
-  "title": "현금 5억 갈아타기 가족 · 인천",
-  "id": "18072688370755988",
-  "link": "https://www.instagram.com/p/De38ac1kRqr/",
-  "at": "2026-10-24T19:43"
- },
- {
-  "date": "2026-10-24",
   "series": "budget2",
   "title": "서울 7억대 20평형",
   "id": "18137151625629396",
@@ -2398,5 +2390,13 @@
   "id": "18111595925529796",
   "link": "https://www.instagram.com/p/Dg_bTUakeWS/",
   "at": "2026-12-16T10:30"
+ },
+ {
+  "date": "2026-12-16",
+  "series": "rank2",
+  "title": "경기 시·구 집값 순위",
+  "id": "18000311969842203",
+  "link": "https://www.instagram.com/p/Dg_jZAUIaCJ/",
+  "at": "2026-12-16T11:40"
  }
 ]
