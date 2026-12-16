@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-25",
-  "series": "reelday",
-  "title": "인천 하락 순위 TOP 5 영상",
-  "id": "18083667542710027",
-  "link": "https://www.instagram.com/reel/De4dEqHFF3m/",
-  "at": "2026-10-25T00:28"
- },
- {
-  "date": "2026-10-25",
   "series": "dong",
   "title": "구로구 동별 대표 아파트 30평형",
   "id": "18013851428976573",
@@ -2398,5 +2390,13 @@
   "id": "17979346827167632",
   "link": "https://www.instagram.com/p/Dg_yjpNAG7w/",
   "at": "2026-12-16T13:53"
+ },
+ {
+  "date": "2026-12-17",
+  "series": "rank",
+  "title": "서울 해제된 신고가",
+  "id": "18139808980677628",
+  "link": "https://www.instagram.com/p/DhBwzzbHGYB/",
+  "at": "2026-12-17T08:16"
  }
 ]
