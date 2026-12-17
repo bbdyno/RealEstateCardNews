@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-25",
-  "series": "dong",
-  "title": "구로구 동별 대표 아파트 30평형",
-  "id": "18013851428976573",
-  "link": "https://www.instagram.com/p/De5f-z5lamr/",
-  "at": "2026-10-25T10:13"
- },
- {
-  "date": "2026-10-25",
   "series": "budget",
   "title": "경기 5억대 30평형",
   "id": "18137176513648259",
@@ -2398,5 +2390,13 @@
   "id": "18139808980677628",
   "link": "https://www.instagram.com/p/DhBwzzbHGYB/",
   "at": "2026-12-17T08:16"
+ },
+ {
+  "date": "2026-12-17",
+  "series": "dong",
+  "title": "강남구 동별 대표 아파트 30평형",
+  "id": "18144030082728724",
+  "link": "https://www.instagram.com/p/DhB-nUUml6c/",
+  "at": "2026-12-17T10:17"
  }
 ]
