@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-25",
-  "series": "dong2",
-  "title": "구로구 동별 대표 아파트 20평형",
-  "id": "18143200429611503",
-  "link": "https://www.instagram.com/p/De5-9lPFHJI/",
-  "at": "2026-10-25T14:43"
- },
- {
-  "date": "2026-10-25",
   "series": "rank2",
   "title": "경기 거래량 순위",
   "id": "18138966340555386",
@@ -2398,5 +2390,13 @@
   "id": "18139267018830444",
   "link": "https://www.instagram.com/p/DhCc3yrFSq2/",
   "at": "2026-12-17T14:41"
+ },
+ {
+  "date": "2026-12-17",
+  "series": "rank2",
+  "title": "세종 신고가 순위",
+  "id": "18091036907315926",
+  "link": "https://www.instagram.com/p/DhCjyw0FthP/",
+  "at": "2026-12-17T15:42"
  }
 ]
