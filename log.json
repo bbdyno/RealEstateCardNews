@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-25",
-  "series": "cash",
-  "title": "현금 3억 맞벌이 부부 · 서울",
-  "id": "18014148326958007",
-  "link": "https://www.instagram.com/p/De6hbMwkSeN/",
-  "at": "2026-10-25T19:44"
- },
- {
-  "date": "2026-10-25",
   "series": "budget2",
   "title": "경기 5억대 20평형",
   "id": "18394397197160576",
@@ -2398,5 +2390,13 @@
   "id": "17920862445474684",
   "link": "https://www.instagram.com/p/DhC_TO7FVJR/",
   "at": "2026-12-17T19:42"
+ },
+ {
+  "date": "2026-12-18",
+  "series": "rank",
+  "title": "인천 시·구 집값 순위",
+  "id": "18106785701391637",
+  "link": "https://www.instagram.com/p/DhEVKafFA13/",
+  "at": "2026-12-18T08:12"
  }
 ]
