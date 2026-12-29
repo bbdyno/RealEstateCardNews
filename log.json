@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-28",
-  "series": "dong",
-  "title": "강남구 동별 대표 아파트 30평형",
-  "id": "18112749389175269",
-  "link": "https://www.instagram.com/p/DfBOfdjGmtn/",
-  "at": "2026-10-28T10:14"
- },
- {
-  "date": "2026-10-28",
   "series": "budget",
   "title": "서울 10억대 30평형",
   "id": "18129315511795890",
@@ -2398,5 +2390,13 @@
   "id": "17940196224145925",
   "link": "https://www.instagram.com/p/Dhhd1vnkVeN/",
   "at": "2026-12-29T15:46"
+ },
+ {
+  "date": "2026-12-30",
+  "series": "rank",
+  "title": "전남광주 거래량 순위",
+  "id": "18075192728509893",
+  "link": "https://www.instagram.com/p/DhjP7kxjyTU/",
+  "at": "2026-12-30T08:23"
  }
 ]
