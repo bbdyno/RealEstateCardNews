@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-28",
-  "series": "budget",
-  "title": "서울 10억대 30평형",
-  "id": "18129315511795890",
-  "link": "https://www.instagram.com/p/DfBcSiBDNlo/",
-  "at": "2026-10-28T12:14"
- },
- {
-  "date": "2026-10-28",
   "series": "motion",
   "title": "세종 신고가 순위 TOP 5 영상",
   "id": "18099279617345622",
@@ -2398,5 +2390,13 @@
   "id": "18075192728509893",
   "link": "https://www.instagram.com/p/DhjP7kxjyTU/",
   "at": "2026-12-30T08:23"
+ },
+ {
+  "date": "2026-12-30",
+  "series": "dong",
+  "title": "강서구 동별 대표 아파트 30평형",
+  "id": "17914716612671104",
+  "link": "https://www.instagram.com/p/DhjcdlAmiUX/",
+  "at": "2026-12-30T10:12"
  }
 ]
