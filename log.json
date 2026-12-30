@@ -1,14 +1,6 @@
 [
  {
   "date": "2026-10-28",
-  "series": "motion",
-  "title": "세종 신고가 순위 TOP 5 영상",
-  "id": "18099279617345622",
-  "link": "https://www.instagram.com/reel/DfBf9QkieMv/",
-  "at": "2026-10-28T12:46"
- },
- {
-  "date": "2026-10-28",
   "series": "dong2",
   "title": "강남구 동별 대표 아파트 20평형",
   "id": "18109840181253327",
@@ -2398,5 +2390,13 @@
   "id": "17914716612671104",
   "link": "https://www.instagram.com/p/DhjcdlAmiUX/",
   "at": "2026-12-30T10:12"
+ },
+ {
+  "date": "2026-12-30",
+  "series": "dong2",
+  "title": "강서구 동별 대표 아파트 20평형",
+  "id": "18390174793237199",
+  "link": "https://www.instagram.com/p/Dhj7XdUjkrT/",
+  "at": "2026-12-30T14:43"
  }
 ]
